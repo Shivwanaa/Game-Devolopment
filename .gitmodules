@@ -1,0 +1,6 @@
+[submodule "chessfinal"]
+	path = chessfinal
+	url = https://github.com/Shivwanaa/chessfinal
+[submodule "zombiefinal"]
+	path = zombiefinal
+	url = https://github.com/Shivwanaa/zombiefinal
